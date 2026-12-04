@@ -89,9 +89,9 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ### Tệp đầu vào (SHA-256)
 
-- `Ronaldo_clip_086_hieu.xml` · `3ac4ca853b3898bab8b97d148f4244434d5636123ba869b633a3074dade1eed3`
-- `Ronaldo_clip_086_long.xml` · `429c98903d19642d39bc17ed020e86f6ff209f63a191382c7bacaec72b4d8a67`
-- `Ronaldo_clip_086_phu.xml` · `b8a3b20d5b19286306643a7f2aadf04f3bdbcfb301ce1779cb005f56a09fb4fd`
+- `Ronaldo_clip_086_hieu.xml` · `45a40ba7eddf3566bf2df9af59aea9a250a495c688e8a1e402a37c2f8dc59b8b`
+- `Ronaldo_clip_086_long.xml` · `6e340a6753093d2af42da8e833aafd9b1b77a15144e9a679c24e76a5c7bd8494`
+- `Ronaldo_clip_086_phu.xml` · `dee66a78f69835d071ebd74994762fea3097ab3e89eb70f62e69fd6c95e8d034`
 
 ## IAA v1
 
@@ -183,9 +183,9 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ### Tệp đầu vào (SHA-256)
 
-- `Ronaldo_clip_086_hieu.xml` · `221cae30da0d7190bb0d79ce1eaf223d2958fa3ec5c784b3d8ae31594b694da2`
-- `Ronaldo_clip_086_long.xml` · `90bf46455af1d4991f4d13fde4e1c824609cb6fc94cfb79785ee441bd05c1ff4`
-- `Ronaldo_clip_086_phu.xml` · `808be84faae764fc91910d42affe591c1618d0591b2f071f5520f6bc533f09ea`
+- `Ronaldo_clip_086_hieu.xml` · `43dc5466376d190a3c609e292387dbbdfa70ac9086c2a7e35f0e9e3b15450e56`
+- `Ronaldo_clip_086_long.xml` · `e9cc9ae2c028444ed8e3cf0d78e658d659f27d0fca80d1419be2cd7a94d32688`
+- `Ronaldo_clip_086_phu.xml` · `1a90512e9ef33abf0cd53e2e9f464870793c8ec7ead01965acb791d382888f6f`
 
 ## Phân tích bất đồng
 

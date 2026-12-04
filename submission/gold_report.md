@@ -59,14 +59,14 @@ Chép số liệu vào memo 5 dòng (templates/decision.md). Rủi ro còn lại
 
 ## Tệp đầu vào (SHA-256)
 
-- `Ronaldo_clip_004_hieu.xml` · `a5efcbbb59b4d23ba03391a69acd8b41d579e1578a082dbf25a4e8baa7169654`
-- `Ronaldo_clip_083_hieu.xml` · `bd7393ed8615263bde8d13bae4b408de2084732905ff0a58bf741309d5814c8b`
+- `Ronaldo_clip_004_hieu.xml` · `2e7458f86fd30188a42e0d9daab4b1e29fd6e5f53ef0808592df068a9f0fb29c`
+- `Ronaldo_clip_083_hieu.xml` · `0cb94b678d4479f6006444c0baa51090c1bb786383e281ce674fe18490aa63ae`
 - `Ronaldo_clip_086_hieu.xml` · `43dc5466376d190a3c609e292387dbbdfa70ac9086c2a7e35f0e9e3b15450e56`
 - `Ronaldo_clip_086_long.xml` · `e9cc9ae2c028444ed8e3cf0d78e658d659f27d0fca80d1419be2cd7a94d32688`
 - `Ronaldo_clip_086_phu.xml` · `1a90512e9ef33abf0cd53e2e9f464870793c8ec7ead01965acb791d382888f6f`
 - `Ronaldo_clip_086_team-gold.xml` · `4665e315dd02020460fc03c802fac111a43a9eed118047bdcb100bda004859af`
-- `Ronaldo_clip_174_phu.xml` · `98967c0507f3ed103ed3df4d0c50c5abcb93771bba5f92bdc0be0ef36acadb65`
-- `Ronaldo_clip_289_phu.xml` · `4b6aac7a738c21e4c4a10d56ed7e58463d065aa15daa618631fa02ea509647a5`
-- `Ronaldo_clip_308_long.xml` · `083194efffdcb40bdddea8c33e2febe55651c5f7a85bee09f3aa9eca373b91a2`
-- `Ronaldo_clip_357_long.xml` · `8f10d8c802da8e78a512ac0fe08031198e147f205ae891ff8190a95aad994f0d`
-- `qc2_sheet.csv` · `bfc0447868ee8ad834fb84241ff987f0062cc7c12f7bded1f196fdf09be15c95`
+- `Ronaldo_clip_174_phu.xml` · `2da0bea47a3448ec744a357f28c120c8464f0bd2826afb41c53f568b823fc4de`
+- `Ronaldo_clip_289_phu.xml` · `d3605798f9edf44ef5d5f4194206ccbcfc5b540c80b99d59d998d4566a86f89d`
+- `Ronaldo_clip_308_long.xml` · `21844889f407d541defa517cdc50764ec99b8beb9c504e86e13b3b7dcbd0f45e`
+- `Ronaldo_clip_357_long.xml` · `1f7085b461a7abe9fe3404a715a8d91960233d62f63fdc78a429d438e68361da`
+- `qc2_sheet.csv` · `00ef9a16317f2c1640703a782b9182687a652cfd52f663c1a0741509463a4d4e`

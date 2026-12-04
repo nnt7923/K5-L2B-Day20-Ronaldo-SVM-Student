@@ -84,9 +84,9 @@ L082,clip_174,4,1,road_curb,,,,no,
 L083,clip_174,24,1,road_curb,,,,no,
 L084,clip_174,4,2,drivable,,,,no,
 L085,clip_174,24,2,drivable,,,,no,
-L086,clip_174,31,3,traffic_sign,,,,no,group sửa prohibitory → warning (tam giác giao nhau) trước khi chốt
-L087,clip_174,36,3,traffic_sign,,,,no,group sửa prohibitory → warning (tam giác giao nhau) trước khi chốt
-L088,clip_174,31,4,traffic_sign,,,,no,group sửa prohibitory → information (biển chỗ qua đường) trước khi chốt
+L086,clip_174,31,3,traffic_sign,,,,no,group đã sửa prohibitory → warning (tam giác giao nhau) trước khi chốt
+L087,clip_174,36,3,traffic_sign,,,,no,group đã sửa prohibitory → warning (tam giác giao nhau) trước khi chốt
+L088,clip_174,31,4,traffic_sign,,,,no,group đã sửa prohibitory → information (biển chỗ qua đường) trước khi chốt
 L089,clip_289,4,0,lane,,,,no,
 L090,clip_289,24,0,lane,,,,no,
 L091,clip_289,44,0,lane,,,,no,
@@ -103,8 +103,8 @@ L101,clip_308,4,2,lane,,,,no,
 L102,clip_308,4,3,road_curb,,,,no,
 L103,clip_308,4,4,drivable,,,,no,
 L104,clip_308,4,5,drivable,,,,no,
-L105,clip_308,42,6,traffic_sign,,,,no,group kiểm lại trước khi chốt (biển chỉ làn)
-L106,clip_308,46,7,traffic_sign,,,,no,group kiểm lại trước khi chốt
+L105,clip_308,42,6,traffic_sign,,,,no,Long đã kiểm lại trong CVAT và xác nhận group đúng (2026-12-04 22:46)
+L106,clip_308,46,7,traffic_sign,,,,no,Long đã kiểm lại trong CVAT và xác nhận group đúng (2026-12-04 22:46)
 L107,clip_357,2,0,lane,,,,no,
 L108,clip_357,31,1,lane,,,,no,tách track ở f30 do xe quay chuyển làn qua vạch đứt; position bất biến nên mở track mới — hợp lệ
 L109,clip_357,2,2,lane,,,,no,
