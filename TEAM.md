@@ -10,7 +10,7 @@
 | … (Hiếu) | Annotator `hieu` → Annotator `hieu` (giữ overlap đến v1) | cvat_export/v0, v1: Ronaldo_clip_086_hieu.xml |
 | … (Phú) | Annotator `phu` → Annotator `phu` (giữ overlap đến v1) | cvat_export/v0, v1: Ronaldo_clip_086_phu.xml |
 | … (Long) | Annotator `long` → Annotator `long` (giữ overlap đến v1) | cvat_export/v0, v1: Ronaldo_clip_086_long.xml |
-| … (Phúc) | Reviewer/QA → Guideline owner | CVAT project, prelabel_report.md; vòng 2: team-gold, gold_report.md, cập nhật guideline v1 + changelog |
+| hhuuphucc (Phúc) | Reviewer/QA → Guideline owner | CVAT project, prelabel_report.md; vòng 2: team-gold, gold_report.md, cập nhật guideline v1 + changelog |
 
 Thêm một dòng nếu nhóm có 5 người.
 
